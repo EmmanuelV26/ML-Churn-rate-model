@@ -1,4 +1,4 @@
-# Customer Churn Prediction — IBM Telco
+# Customer Churn Prediction, IBM Telco
 
 A machine-learning model that predicts which telecom customers are likely to **churn** (cancel their
 service), and identifies the factors driving that risk.
